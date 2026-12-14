@@ -13,9 +13,9 @@
 
 <p align="center">🌐 <a href="README_cn.md">简体中文</a></p>
 
-**Mark** is a personified AI agent dedicated to **quantitative strategy development** for Hong Kong and US equities, built on [pi](https://github.com/xhqing/pi-harness). It designs backtestable trading strategies as deterministic code, runs them against years of historical data to calibrate their credibility. Strategies are **developed independently** — no dependency on, and no delivery to, any trade-execution project.
+**Mark** is a personified AI agent dedicated to **quantitative strategy development** for Hong Kong and US equities, built on [pi](https://github.com/carboncmdr/pi-harness). It designs backtestable trading strategies as deterministic code, runs them against years of historical data to calibrate their credibility. Strategies are **developed independently** — no dependency on, and no delivery to, any trade-execution project.
 
-> This repository is the **main repository** (the agent project) of the Mark system: the agent's operating discipline (AGENTS.md), methodology and open components. The active intraday research lives in the **[Intraday](https://github.com/xhqing/Intraday)** sub-project repository (see [Repository Landscape](#repository-landscape)).
+> This repository is the **main repository** (the agent project) of the Mark system: the agent's operating discipline (AGENTS.md), methodology and open components. The active intraday research lives in the **[Intraday](https://github.com/carboncmdr/Intraday)** sub-project repository (see [Repository Landscape](#repository-landscape)).
 
 ---
 
@@ -26,7 +26,7 @@ The edge comes from mathematical rigor that can be reproduced:
 - **Fully quantified output.** Every field is a number or a finite enum — no qualitative prose ("momentum weakening"). This is what separates quant from discretionary.
 - **Backtest-validated credibility.** A strategy does not grade itself; its confidence comes from historically measured win-rate / avg-R of its signal category.
 - **Pure functions, no lookahead.** Same bars + same params → same output, always. No future data leaks into a decision.
-- **Honest negative results.** Falsified ideas are documented, not buried — see the "already falsified" section of any strategy doc (e.g. [`Swing/trend/STRATEGY.md`](https://github.com/xhqing/Swing/blob/main/trend/STRATEGY.md)).
+- **Honest negative results.** Falsified ideas are documented, not buried — see the "already falsified" section of any strategy doc (e.g. [`Swing/trend/STRATEGY.md`](https://github.com/carboncmdr/Swing/blob/main/trend/STRATEGY.md)).
 - **Walk-forward, multi-year validation.** In-sample means nothing; out-of-sample with zero degradation is the bar.
 
 <p align="center">
@@ -39,15 +39,15 @@ This repository holds the agent project only: Mark's operating discipline, metho
 
 | Repository | What it is |
 |---|---|
-| **[Intraday](https://github.com/xhqing/Intraday)** | Active intraday research (order-flow features, minute-level ML signals, walk-forward validation) |
-| **[Swing](https://github.com/xhqing/Swing)** | Day-K trend-following strategy — **complete documentation** (logic, params, 20-year × 37-stock backtest, honest caveats, falsified alternatives) |
-| **[gridtrader](https://github.com/xhqing/gridtrader)** | Grid-trading strategy development & backtesting tool (Python / backtrader) |
+| **[Intraday](https://github.com/carboncmdr/Intraday)** | Active intraday research (order-flow features, minute-level ML signals, walk-forward validation) |
+| **[Swing](https://github.com/carboncmdr/Swing)** | Day-K trend-following strategy — **complete documentation** (logic, params, 20-year × 37-stock backtest, honest caveats, falsified alternatives) |
+| **[gridtrader](https://github.com/carboncmdr/gridtrader)** | Grid-trading strategy development & backtesting tool (Python / backtrader) |
 
 Each sub-project carries its own `AGENTS.md` and its own `VERSION` / `CHANGELOG.md`. The three used to be merged into this repository as directories between 2026-11-08 and 2026-11-23; they are separate repositories again, with their commit history intact.
 
-## Part of the xhqing Agent Team
+## Part of the carboncmdr Agent Team
 
-Mark is a member of the [xhqing AI agent team](https://github.com/xhqing) — a fleet of personified agents covering product research, digital production, growth, trading, legal, QA and more. See the [team overview](https://github.com/xhqing) for the full roster.
+Mark is a member of the [carboncmdr AI agent team](https://github.com/carboncmdr) — a fleet of personified agents covering product research, digital production, growth, trading, legal, QA and more. See the [team overview](https://github.com/carboncmdr) for the full roster.
 
 ## Disclaimer
 
@@ -55,6 +55,6 @@ Strategy research for educational purposes. Nothing here is investment advice; b
 
 ## License & Attribution
 
-- **Copyright** (c) 2026 xhqing and contributors. Licensed under the [MIT License](LICENSE.md).
+- **Copyright** (c) 2026 carboncmdr and contributors. Licensed under the [MIT License](LICENSE.md).
 - **Attribution**: If you reference or build upon this work, please keep the copyright notice and credit the source repository.
-- **Citation**: <https://github.com/xhqing/quant-agent>
+- **Citation**: <https://github.com/carboncmdr/quant-agent>

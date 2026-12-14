@@ -13,9 +13,9 @@
 
 <p align="center">🌐 <a href="README.md">English</a></p>
 
-**Mark** 是专职**量化策略开发**的拟人化 AI agent（港股 / 美股），基于 [pi](https://github.com/xhqing/pi-harness) 构建。它把交易思路写成可回测的确定性代码，用多年历史数据回测标定可信度。量化策略**独立开发**，与任何交易执行项目无依赖、无交付关系。
+**Mark** 是专职**量化策略开发**的拟人化 AI agent（港股 / 美股），基于 [pi](https://github.com/carboncmdr/pi-harness) 构建。它把交易思路写成可回测的确定性代码，用多年历史数据回测标定可信度。量化策略**独立开发**，与任何交易执行项目无依赖、无交付关系。
 
-> 本仓库是 Mark 项目的**主仓库**（agent 项目）：agent 运行纪律（AGENTS.md）、方法学与公开组件。进行中的日内策略研究放在子项目仓库 **[Intraday](https://github.com/xhqing/Intraday)**（见下方[仓库版图](#仓库版图)）。
+> 本仓库是 Mark 项目的**主仓库**（agent 项目）：agent 运行纪律（AGENTS.md）、方法学与公开组件。进行中的日内策略研究放在子项目仓库 **[Intraday](https://github.com/carboncmdr/Intraday)**（见下方[仓库版图](#仓库版图)）。
 
 ---
 
@@ -26,7 +26,7 @@ edge 来自可复现的数学严谨：
 - **输出全量化**：每个字段要么是数值、要么是有限枚举——禁止「动能减弱」这类定性文字。这是量化区别于主观交易的本质。
 - **回测验证的可信度**：策略不给自己打分；它的信心来自历史实测的胜率 / avg_R 与样本数。
 - **纯函数、无前视**：同数据 + 同参数 → 永远同结果。未来数据不泄漏进任何决策。
-- **诚实的负结果**：已证伪的想法留档记录、不掩埋——见各策略文档的「已证伪方案」节（如 [`Swing/trend/STRATEGY.md`](https://github.com/xhqing/Swing/blob/main/trend/STRATEGY.md)）。
+- **诚实的负结果**：已证伪的想法留档记录、不掩埋——见各策略文档的「已证伪方案」节（如 [`Swing/trend/STRATEGY.md`](https://github.com/carboncmdr/Swing/blob/main/trend/STRATEGY.md)）。
 - **walk-forward 跨年验证**：样本内说明不了什么；样本外零衰减才是及格线。
 
 <p align="center">
@@ -39,15 +39,15 @@ edge 来自可复现的数学严谨：
 
 | 仓库 | 是什么 |
 |---|---|
-| **[Intraday](https://github.com/xhqing/Intraday)** | 进行中的日内策略研究（订单流、分钟级 ML 信号、walk-forward 验证） |
-| **[Swing](https://github.com/xhqing/Swing)** | 日 K 趋势跟随策略，**文档完整**（逻辑、参数、20 年 × 37 只回测、诚实标注局限、已证伪方案清单） |
-| **[gridtrader](https://github.com/xhqing/gridtrader)** | 网格交易策略开发与回测工具（Python / backtrader） |
+| **[Intraday](https://github.com/carboncmdr/Intraday)** | 进行中的日内策略研究（订单流、分钟级 ML 信号、walk-forward 验证） |
+| **[Swing](https://github.com/carboncmdr/Swing)** | 日 K 趋势跟随策略，**文档完整**（逻辑、参数、20 年 × 37 只回测、诚实标注局限、已证伪方案清单） |
+| **[gridtrader](https://github.com/carboncmdr/gridtrader)** | 网格交易策略开发与回测工具（Python / backtrader） |
 
 每个子项目各带自己的 `AGENTS.md` 与 `VERSION` / `CHANGELOG.md`。三者曾在 2026-11-08 – 2026-11-23 间并入本仓库成为目录，现在是独立仓库、提交历史完整。
 
-## xhqing Agent 团队成员
+## carboncmdr Agent 团队成员
 
-Mark 是 [xhqing AI agent 团队](https://github.com/xhqing)的成员——一支覆盖选品、数字生产、增长、交易、法务、测试等职能的拟人化 agent 舰队。完整名册见[团队总览](https://github.com/xhqing)。
+Mark 是 [carboncmdr AI agent 团队](https://github.com/carboncmdr)的成员——一支覆盖选品、数字生产、增长、交易、法务、测试等职能的拟人化 agent 舰队。完整名册见[团队总览](https://github.com/carboncmdr)。
 
 ## 免责声明
 
@@ -55,6 +55,6 @@ Mark 是 [xhqing AI agent 团队](https://github.com/xhqing)的成员——一�
 
 ## 版权与署名
 
-- **版权**：Copyright (c) 2026 xhqing and contributors，基于 [MIT 许可证](LICENSE.md)发布。
+- **版权**：Copyright (c) 2026 carboncmdr and contributors，基于 [MIT 许可证](LICENSE.md)发布。
 - **署名方式**：引用或基于本项目二次开发时，请保留版权声明并注明来源仓库。
-- **项目地址引用**：<https://github.com/xhqing/quant-agent>
+- **项目地址引用**：<https://github.com/carboncmdr/quant-agent>

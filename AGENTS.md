@@ -77,14 +77,14 @@ Mark 的核心产物是**量化策略代码 + 回测标定的可信度查表**�
 
 | 子项目仓库 | 内容 | 可见性 |
 |---|---|---|
-| [`xhqing/Intraday`](https://github.com/xhqing/Intraday) | 日内尺度策略研究（订单流 mbo 特征、分钟级 ML 信号、walk-forward 验证、执行口径模拟） | public |
-| [`xhqing/Swing`](https://github.com/xhqing/Swing) | 日 K 趋势跟随策略工具集（美股大盘股，完整文档 + 回测验证 + 可信度标定） | public |
-| [`xhqing/gridtrader`](https://github.com/xhqing/gridtrader) | 网格交易策略开发及回测工具（Python / backtrader / Pipenv，默认分支 `main`） | public |
+| [`carboncmdr/Intraday`](https://github.com/carboncmdr/Intraday) | 日内尺度策略研究（订单流 mbo 特征、分钟级 ML 信号、walk-forward 验证、执行口径模拟） | public |
+| [`carboncmdr/Swing`](https://github.com/carboncmdr/Swing) | 日 K 趋势跟随策略工具集（美股大盘股，完整文档 + 回测验证 + 可信度标定） | public |
+| [`carboncmdr/gridtrader`](https://github.com/carboncmdr/gridtrader) | 网格交易策略开发及回测工具（Python / backtrader / Pipenv，默认分支 `main`） | public |
 | **NewsScoreStudy** | 只列名，不介绍内容 | private |
 | **hyperliquid-research-trial** | 只列名，不介绍内容 | private |
 | **market-data-backup** | 行情数据快照仓（tick / 订单簿 / 分钟 K / 日 K 快照挂在 GitHub Release 上，仓库本体只有说明） | private |
 
-- **地址**：上表未写 URL 的均为 `github.com/xhqing/<名字>`。
+- **地址**：上表未写 URL 的均为 `github.com/carboncmdr/<名字>`。
 - **规则与工具强制各归各**：每个子项目的规则文件、`.pi/`、门禁脚本与工具强制都在它自己的仓库里，本仓库不写副本、不代管；动哪个子项目，就在那个子项目的目录 / worktree 里开会话。
 - **历史**：Intraday / Swing / gridtrader 于 2026-11-08 曾并入本仓库、成为三个目录，**2026-11-23 按用户要求抽回为独立仓库**（内容含并入期间的最新版，提交历史连续）。
 - **会话角色三级（2026-11-25 团队统一口径）**：判据只有两条——cwd 所在项目 + 当前是否停在 `main`。**agentLeader** = 本仓库主工作区（main 分支），管本仓库 + 名下全部子项目：local main 只做 `fetch` + `merge --ff-only`，另负责建删 worktree、派单、合并、发版、收尾；**subLeader** = 子项目主工作区（main 分支），只管自身项目：自身 local main 的 ff 同步、从自身 main 建删任务 worktree、派 Worker、合并自身 PR、发自身版本、回收 Worker，对上级与 sibling 子项目只读；**Worker** = 任何项目的非 main 分支 worktree，只干当前 worktree 这一件事，不碰 local main、不建删 worktree、不合并 PR、不发版。
