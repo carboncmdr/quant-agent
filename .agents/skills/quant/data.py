@@ -47,7 +47,7 @@ TMP = PROJECT_ROOT / "tmp"                 # 临时产物目录（已 gitignore�
 SNAPSHOT_DIR = TMP / "snapshot"            # 快照打包输出目录
 RESTORE_DIR = TMP / "restore"              # 恢复下载目录
 
-BACKUP_REPO = "xhqing/market-data-backup"  # 私有备份仓库（Release 挂快照包）
+BACKUP_REPO = "carboncmdr/market-data-backup"  # 私有备份仓库（Release 挂快照包）
 FUTU_HOST = "127.0.0.1"
 FUTU_PORT = 11111
 MAX_COUNT = 100_000        # 富途单次 request_history_kline 上限（实测 10 万根）

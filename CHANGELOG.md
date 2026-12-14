@@ -2,6 +2,12 @@
 
 ## [未发布]
 
+### 变更（版权、署名与自仓库链接里的用户名 xhqing 改为 carboncmdr，2026-12-14）
+
+- **为什么改**：GitHub 用户名已由 xhqing 改为 carboncmdr，全团队统一把版权归属说明、署名与指向自己仓库的链接改成新用户名。
+- **改了什么**：`README.md` / `README_cn.md`（署名段、仓库版图、团队链接、版权行、项目地址）、`LICENSE.md`、`CONTRIBUTING.md` / `CONTRIBUTING_cn.md`、`AGENTS.md`、`.pi/APPEND_SYSTEM.md`、`.agents/skills/quant/data.py`（`BACKUP_REPO` 常量）、`.agents/skills/quant/schema.md`、`.commit-cache.md`，共 45 处。`CHANGELOG.md` 历史条目按规则保留原样。
+- **回归风险**：无——只改用户名文字与链接；`BACKUP_REPO` 随账号迁移仍指向同一私有仓库，旧路径由 GitHub 重定向。
+
 ### 变更（补齐「超额收益」的两种用法；系列标题统一为「夏普比率与 t 统计量的关系」，2026-12-14）
 
 - **为什么改**：① 用户要求在《夏普比率与 t 统计量的关系（一）》§1.1 说清「超额收益」有两种用法、本文按学术定义——原文只有一句把「超额收益」与「主动收益」分清，没交代行业口语把减任何基准的差值都叫超额收益的宽泛用法，读者容易反过来以为学术定义也是这样；② 用户口径：系列标题统一用「t 统计量」，原标题把「t 检验」与「t 值」两种叫法并列写进标题，容易让人误以为是两件事。
