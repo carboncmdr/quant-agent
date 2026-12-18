@@ -2,6 +2,12 @@
 
 ## [未发布]
 
+### 变更（会话角色改名：subLeader → projLeader，Worker 拆为 agentWorker / projWorker，2026-12-18）
+
+- **为什么改**：用户 2026-12-18 重定义团队会话角色并改了呼叫协议（权威：`~/.pi/agent/AGENTS.md`「Leader / Worker 的定义」与 `~/.pi/agent/docs/agents-registry.md` 第 5 条）——旧名 `subLeader` 改叫 `projLeader`，`Worker` 按所属项目拆成 `agentWorker`（Agent 项目 worktree）/ `projWorker`（子项目 worktree），子项目会话按 `<项目名>-projLeader` / `<项目名>-projWorker` 命名；另新增硬规则「任何 agent 不得修改其它 agent 项目的任何内容」。本仓库规则里仍是旧角色名，会按旧口径误读各会话的角色与权限。
+- **改了什么**：① `AGENTS.md`「会话角色三级」一条改写为四级（agentLeader / projLeader / agentWorker / projWorker）并注明取代 2026-11-25 的三级口径；② `.pi/APPEND_SYSTEM.md` 第 3 节标题改为四级，各级职责换成新名，补一条呼叫协议（会话命名、只 call 自己负责的项目、不得修改其它 agent 项目），派活一节由「包出 subLeader / Worker」改为「包出 projLeader / projWorker」。`CHANGELOG.md` 历史条目按规则保留原样。
+- **回归风险**：无——只改角色名称与呼叫协议表述，与全局规则、注册表口径一致。
+
 ### 变更（版权、署名与自仓库链接里的用户名 xhqing 改为 carboncmdr，2026-12-14）
 
 - **为什么改**：GitHub 用户名已由 xhqing 改为 carboncmdr，全团队统一把版权归属说明、署名与指向自己仓库的链接改成新用户名。
