@@ -2,6 +2,12 @@
 
 ## [未发布]
 
+### 变更（`docs/sharpe-tstat-1.md` 的公式与加粗改为渲染更稳的写法，2026-12-26）
+
+- **为什么改**：该文件的显示公式原先把 `$$…$$` 写在同一行、加粗又常跨过行内数学式（`**…$x$…**`）。部分 Markdown 渲染器不把单行 `$$…$$` 识别为独立公式块，跨数学式的加粗也会被切碎成「粗体 / 数学式 / 剩下的粗体标记」。
+- **改了什么**：`docs/sharpe-tstat-1.md` ① 9 处单行 `$$…$$` 公式改为 `$$` 独占一行的多行块（公式内容不变）；② 4 处跨行内数学式的加粗拆成「粗体 — 数学式 — 粗体」三段（`**样本标准差取** $n-1$**，这是定义口径**` 这类）；③ Sharpe (1994) 重印版裸 URL 改为 Markdown 链接；④ 收拢一处多余空行、补齐文件末尾换行。
+- **回归风险**：无——只改排版写法，公式与正文一字未动；已用 CommonMark 渲染核对加粗与公式块均正常，`math-vars` 符号检查通过（rc=0）。
+
 ### 变更（会话角色改名：subLeader → projLeader，Worker 拆为 agentWorker / projWorker，2026-12-18）
 
 - **为什么改**：用户 2026-12-18 重定义团队会话角色并改了呼叫协议（权威：`~/.pi/agent/AGENTS.md`「Leader / Worker 的定义」与 `~/.pi/agent/docs/agents-registry.md` 第 5 条）——旧名 `subLeader` 改叫 `projLeader`，`Worker` 按所属项目拆成 `agentWorker`（Agent 项目 worktree）/ `projWorker`（子项目 worktree），子项目会话按 `<项目名>-projLeader` / `<项目名>-projWorker` 命名；另新增硬规则「任何 agent 不得修改其它 agent 项目的任何内容」。本仓库规则里仍是旧角色名，会按旧口径误读各会话的角色与权限。
